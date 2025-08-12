@@ -1,1 +1,1 @@
-# my-first-projectt
+# goit-homeworkone
